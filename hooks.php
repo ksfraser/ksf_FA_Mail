@@ -89,10 +89,10 @@ if (file_exists($composerDepsPath)) {
             }
         }
         if ($changed) {
-            $content = "<?php\n\n\$installed_extensions = "
+            $content = "<?php\n\n$installed_extensions = "
                 . var_export($exts, true) . ";\n";
             if (isset($next_extension_id)) {
-                $content .= "\$next_extension_id = {$next_extension_id};\n";
+                $content .= "$next_extension_id = {$next_extension_id};\n";
             }
             file_put_contents($file, $content);
         }
