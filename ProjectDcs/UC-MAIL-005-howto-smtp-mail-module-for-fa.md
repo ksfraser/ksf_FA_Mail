@@ -1,6 +1,6 @@
 # UC-MAIL-005 — HOWTO: SMTP Mail module for FA
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0002148
+@BABOK Related: UC-MAIL-005, BR-MAIL-002
 Status: Historical (resolved / fixed) — imported from archive
 Module: ksf_FA_Mail
 Imported as: Use Case (Mantis type: HOWTO)
@@ -33,7 +33,7 @@ Possible the next time I install a module the status could get reset.
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_FA_Mail/ProjectDcs/BR-MAIL-002-outbound-from-email-address-and-signature-by-salesman.md`
 
 **Children:** _none_
 

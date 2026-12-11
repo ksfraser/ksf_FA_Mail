@@ -1,6 +1,6 @@
 # UC-MAIL-004 — Email Customer updates
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000070
+@BABOK Related: UC-MAIL-004, BR-MAIL-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Mail
 Imported as: Use Case (Mantis type: IDEA)
@@ -19,7 +19,7 @@ Similarly when we generate invoices or receive payments.
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_FA_Mail/ProjectDcs/BR-MAIL-001-email-customer-payment-receipt.md`
 
 **Children:** _none_
 

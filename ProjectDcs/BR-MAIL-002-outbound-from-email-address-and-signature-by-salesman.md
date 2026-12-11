@@ -14,6 +14,10 @@ When sending invoices, etc, have the PDF header and the email details depend upo
 
 ## Relationships
 
+**Tests:** UAT-MAIL-002
+
+**Use Cases:** `ksf_FA_Mail/ProjectDcs/UC-MAIL-005-howto-smtp-mail-module-for-fa.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

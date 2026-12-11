@@ -24,6 +24,10 @@ reporting/includes/pdf_report.inc
 
 ## Relationships
 
+**Tests:** UAT-MAIL-003
+
+**Use Cases:** `ksf_FA_Mail/ProjectDcs/UC-MAIL-002-nice-salutation-address.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

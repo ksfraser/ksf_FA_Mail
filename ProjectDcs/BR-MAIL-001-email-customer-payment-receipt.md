@@ -18,6 +18,10 @@ Enhance to email payment receipt.
 
 ## Relationships
 
+**Tests:** UAT-MAIL-001
+
+**Use Cases:** `ksf_FA_Mail/ProjectDcs/UC-MAIL-001-email-payment-receipt.md`, `ksf_FA_Mail/ProjectDcs/UC-MAIL-004-email-customer-updates.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_
